@@ -1,0 +1,6 @@
+@CentralizedException_LoggingDemo_HostAddress = http://localhost:5149
+
+GET {{CentralizedException_LoggingDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
